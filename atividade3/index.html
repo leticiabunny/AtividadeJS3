@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>else if - Nota - Atividade 3</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <header class="topo">
+        <h1>else if - Nota</h1>
+        <p>Atividade 3 (Material 3 - 25) · <a href="../index.html">← voltar</a></p>
+    </header>
+
+    <main class="conteudo">
+        <p class="enunciado">Classificar a nota: &gt;= 9 Excelente, &gt;= 7 Bom, &gt;= 5 Regular, &lt; 5 Insuficiente.</p>
+
+        <div class="duas-colunas">
+            <div>
+                <h2>Código (script.js)</h2>
+                <pre>// Atividade 3 - else if (classificar a nota)
+
+let nota = 8.5;
+
+console.log(&quot;Nota:&quot;, nota);
+
+if (nota &gt;= 9) {
+    console.log(&quot;Excelente&quot;);
+} else if (nota &gt;= 7) {
+    console.log(&quot;Bom&quot;);
+} else if (nota &gt;= 5) {
+    console.log(&quot;Regular&quot;);
+} else {
+    console.log(&quot;Insuficiente&quot;);
+}
+
+// O JavaScript testa de cima para baixo e para no PRIMEIRO que for verdadeiro.
+// Nota 8.5: não é &gt;= 9, mas é &gt;= 7 → &quot;Bom&quot;
+</pre>
+            </div>
+            <div>
+                <h2>Resultado do console</h2>
+                <div id="console-tela"></div>
+            </div>
+        </div>
+
+        <p class="dica">Para ver no console de verdade: aperte <kbd>F12</kbd> (ou botão direito → Inspecionar) e clique na aba <b>Console</b>.</p>
+    </main>
+
+    <!-- Primeiro o arquivo que mostra o console na tela, depois o script da atividade -->
+    <script src="../console-na-tela.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

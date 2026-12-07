@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desconto em Viagens - Atividade 6</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <header class="topo">
+        <h1>Desconto em Viagens</h1>
+        <p>Atividade 6 (Material 3 - 37/38) · <a href="../index.html">← voltar</a></p>
+    </header>
+
+    <main class="conteudo">
+        <p class="enunciado">Agência de viagens: R$ 3.000 ou mais, R$ 1.500 ou mais e abaixo de R$ 1.500. Os percentuais não vieram no enunciado; foram usados 20%, 10% (igual ao exemplo de R$ 2.000) e 5%. Testado com R$ 2.000, R$ 1.000, R$ 2.500 e R$ 4.000.</p>
+
+        <div class="duas-colunas">
+            <div>
+                <h2>Código (script.js)</h2>
+                <pre>// Atividade 6 - Sistema de Desconto em Viagens
+// Os percentuais não vieram no enunciado, então usei:
+//   R$ 3.000 ou mais    → 20%
+//   R$ 1.500 ou mais    → 10%  (igual ao exemplo de R$ 2.000)
+//   abaixo de R$ 1.500  → 5%
+// Para mudar, é só trocar os números dentro do if/else.
+
+function calcularViagem(valorPacote) {
+    let percentual;
+
+    if (valorPacote &gt;= 3000) {
+        percentual = 20;
+    } else if (valorPacote &gt;= 1500) {
+        percentual = 10;
+    } else {
+        percentual = 5;
+    }
+
+    let valorDesconto = valorPacote * percentual / 100;
+    let totalPagar = valorPacote - valorDesconto;
+
+    console.log(&quot;Valor da viagem: R$&quot;, valorPacote);
+    console.log(&quot;Desconto:&quot;, percentual + &quot;%&quot;);
+    console.log(&quot;Valor do desconto: R$&quot;, valorDesconto);
+    console.log(&quot;Total a pagar: R$&quot;, totalPagar);
+    console.log(&quot;-----------------------------&quot;);
+}
+
+// Exemplo do enunciado
+calcularViagem(2000);   // 10% → desconto R$ 200 → total R$ 1800
+
+// Desafio
+calcularViagem(1000);   // 5%  → desconto R$ 50  → total R$ 950
+calcularViagem(2500);   // 10% → desconto R$ 250 → total R$ 2250
+calcularViagem(4000);   // 20% → desconto R$ 800 → total R$ 3200
+</pre>
+            </div>
+            <div>
+                <h2>Resultado do console</h2>
+                <div id="console-tela"></div>
+            </div>
+        </div>
+
+        <p class="dica">Para ver no console de verdade: aperte <kbd>F12</kbd> (ou botão direito → Inspecionar) e clique na aba <b>Console</b>.</p>
+    </main>
+
+    <!-- Primeiro o arquivo que mostra o console na tela, depois o script da atividade -->
+    <script src="../console-na-tela.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Condição Simples - Atividade 1</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <header class="topo">
+        <h1>Condição Simples</h1>
+        <p>Atividade 1 (Material 3 - 11) · <a href="../index.html">← voltar</a></p>
+    </header>
+
+    <main class="conteudo">
+        <p class="enunciado">Variável <code>idade = 18</code>. SE idade &gt;= 18 → "pode dirigir"; SENÃO → "não pode dirigir".</p>
+
+        <div class="duas-colunas">
+            <div>
+                <h2>Código (script.js)</h2>
+                <pre>// Atividade 1 - Condição simples
+
+let idade = 18;
+
+// SE idade &gt;= 18 → &quot;pode dirigir&quot;
+// SENÃO → &quot;não pode dirigir&quot;
+if (idade &gt;= 18) {
+    console.log(&quot;Idade:&quot;, idade, &quot;→ pode dirigir&quot;);
+} else {
+    console.log(&quot;Idade:&quot;, idade, &quot;→ não pode dirigir&quot;);
+}
+</pre>
+            </div>
+            <div>
+                <h2>Resultado do console</h2>
+                <div id="console-tela"></div>
+            </div>
+        </div>
+
+        <p class="dica">Para ver no console de verdade: aperte <kbd>F12</kbd> (ou botão direito → Inspecionar) e clique na aba <b>Console</b>.</p>
+    </main>
+
+    <!-- Primeiro o arquivo que mostra o console na tela, depois o script da atividade -->
+    <script src="../console-na-tela.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

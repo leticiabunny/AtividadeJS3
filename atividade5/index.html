@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desconto Completo - Atividade 5</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <header class="topo">
+        <h1>Desconto Completo</h1>
+        <p>Atividade 5 (Material 3 - 36) · <a href="../index.html">← voltar</a></p>
+    </header>
+
+    <main class="conteudo">
+        <p class="enunciado">Até R$ 50: 0% · R$ 50 a R$ 100: 5% · R$ 100 a R$ 200: 10% · acima de R$ 200: 15%. Mostra o valor da compra, o percentual, o desconto em reais e o valor final.</p>
+
+        <div class="duas-colunas">
+            <div>
+                <h2>Código (script.js)</h2>
+                <pre>// Atividade 5 - Desconto Completo
+//   até R$ 50,00               → 0%
+//   de R$ 50,00 a R$ 100,00    → 5%
+//   de R$ 100,00 a R$ 200,00   → 10%
+//   acima de R$ 200,00         → 15%
+
+function descontoCompleto(valorCompra) {
+    let percentual;
+
+    if (valorCompra &lt;= 50) {
+        percentual = 0;
+    } else if (valorCompra &lt;= 100) {
+        percentual = 5;
+    } else if (valorCompra &lt;= 200) {
+        percentual = 10;
+    } else {
+        percentual = 15;
+    }
+
+    let valorDesconto = valorCompra * percentual / 100;
+    let valorFinal = valorCompra - valorDesconto;
+
+    console.log(&quot;1. Valor da compra: R$&quot;, valorCompra.toFixed(2));
+    console.log(&quot;2. Percentual de desconto:&quot;, percentual + &quot;%&quot;);
+    console.log(&quot;3. Valor do desconto: R$&quot;, valorDesconto.toFixed(2));
+    console.log(&quot;4. Valor final a pagar: R$&quot;, valorFinal.toFixed(2));
+    console.log(&quot;-----------------------------&quot;);
+}
+
+// Testando os mesmos valores da Atividade 4 e mais um acima de R$ 200
+descontoCompleto(30);
+descontoCompleto(75);
+descontoCompleto(120);
+descontoCompleto(45);
+descontoCompleto(250);
+</pre>
+            </div>
+            <div>
+                <h2>Resultado do console</h2>
+                <div id="console-tela"></div>
+            </div>
+        </div>
+
+        <p class="dica">Para ver no console de verdade: aperte <kbd>F12</kbd> (ou botão direito → Inspecionar) e clique na aba <b>Console</b>.</p>
+    </main>
+
+    <!-- Primeiro o arquivo que mostra o console na tela, depois o script da atividade -->
+    <script src="../console-na-tela.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

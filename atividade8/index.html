@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validação de Cadastro - Atividade 8</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <header class="topo">
+        <h1>Validação de Cadastro</h1>
+        <p>Atividade 8 (Material 3 - 44) · <a href="../index.html">← voltar</a></p>
+    </header>
+
+    <main class="conteudo">
+        <p class="enunciado">Loja virtual: nome não vazio, e-mail com @ e .com, idade &gt;= 18 e senha com no mínimo 6 caracteres. Testa o exemplo da Maria e os 4 casos do desafio extra.</p>
+
+        <div class="duas-colunas">
+            <div>
+                <h2>Código (script.js)</h2>
+                <pre>// Atividade 8 - Validação de Cadastro da Loja Virtual
+// Regras:
+//   Nome: não pode estar vazio
+//   E-mail: deve conter @ e .com
+//   Idade: maior ou igual a 18
+//   Senha: no mínimo 6 caracteres
+
+function validarCadastro(nome, email, idade, senha) {
+
+    // Nome
+    if (nome === &quot;&quot;) {
+        console.log(&quot;❌ Nome: não pode estar vazio&quot;);
+    } else {
+        console.log(&quot;✅ Nome: OK&quot;);
+    }
+
+    // E-mail (precisa ter os dois: @ e .com; o ! significa &quot;NÃO tem&quot;)
+    if (!email.includes(&quot;@&quot;)) {
+        console.log(&quot;❌ E-mail: falta o @&quot;);
+    } else if (!email.includes(&quot;.com&quot;)) {
+        console.log(&quot;❌ E-mail: falta o .com&quot;);
+    } else {
+        console.log(&quot;✅ E-mail: OK&quot;);
+    }
+
+    // Idade
+    if (idade &gt;= 18) {
+        console.log(&quot;✅ Idade: OK&quot;);
+    } else {
+        console.log(&quot;❌ Idade: precisa ter 18 anos ou mais&quot;);
+    }
+
+    // Senha
+    if (senha.length &gt;= 6) {
+        console.log(&quot;✅ Senha: OK&quot;);
+    } else {
+        console.log(&quot;❌ Senha: precisa ter no mínimo 6 caracteres&quot;);
+    }
+
+    // Resultado final: só aprova se TUDO estiver certo (&amp;&amp;)
+    if (nome !== &quot;&quot; &amp;&amp; email.includes(&quot;@&quot;) &amp;&amp; email.includes(&quot;.com&quot;) &amp;&amp; idade &gt;= 18 &amp;&amp; senha.length &gt;= 6) {
+        console.log(&quot;🎉 Cadastro aprovado!&quot;);
+    } else {
+        console.log(&quot;⚠️ Corrija os dados acima para finalizar o cadastro.&quot;);
+    }
+
+    console.log(&quot;-----------------------------&quot;);
+}
+
+// Exemplo de dados (resultado esperado: tudo OK)
+let nome = &quot;Maria&quot;;
+let email = &quot;maria@gmail.com&quot;;
+let idade = 22;
+let senha = &quot;123456&quot;;
+
+console.log(&quot;TESTE PRINCIPAL&quot;);
+validarCadastro(nome, email, idade, senha);
+
+// Desafio extra
+console.log(&quot;DESAFIO 1 - Nome vazio&quot;);
+validarCadastro(&quot;&quot;, email, idade, senha);
+
+console.log(&quot;DESAFIO 2 - E-mail sem @&quot;);
+validarCadastro(nome, &quot;mariagmail.com&quot;, idade, senha);
+
+console.log(&quot;DESAFIO 3 - Idade de 15 anos&quot;);
+validarCadastro(nome, email, 15, senha);
+
+console.log(&quot;DESAFIO 4 - Senha com 4 caracteres&quot;);
+validarCadastro(nome, email, idade, &quot;1234&quot;);
+</pre>
+            </div>
+            <div>
+                <h2>Resultado do console</h2>
+                <div id="console-tela"></div>
+            </div>
+        </div>
+
+        <p class="dica">Para ver no console de verdade: aperte <kbd>F12</kbd> (ou botão direito → Inspecionar) e clique na aba <b>Console</b>.</p>
+    </main>
+
+    <!-- Primeiro o arquivo que mostra o console na tela, depois o script da atividade -->
+    <script src="../console-na-tela.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

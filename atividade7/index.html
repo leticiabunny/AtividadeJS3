@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validação - Atividade 7</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <header class="topo">
+        <h1>Validação</h1>
+        <p>Atividade 7 (Material 3 - 44) · <a href="../index.html">← voltar</a></p>
+    </header>
+
+    <main class="conteudo">
+        <p class="enunciado">Validar: nome com no mínimo 3 caracteres, e-mail com .com e idade maior que 0.</p>
+
+        <div class="duas-colunas">
+            <div>
+                <h2>Código (script.js)</h2>
+                <pre>// Atividade 7 - Validação Completa
+// 1- Nome: mínimo 3 caracteres
+// 2- Email: precisa ter .com
+// 3- Idade: maior que 0
+
+function validar(nome, email, idade) {
+    console.log(&quot;Validando:&quot;, nome, &quot;|&quot;, email, &quot;|&quot;, idade);
+
+    // 1- Nome
+    if (nome.length &gt;= 3) {
+        console.log(&quot;✅ Nome válido&quot;);
+    } else {
+        console.log(&quot;❌ Nome inválido: precisa ter no mínimo 3 caracteres&quot;);
+    }
+
+    // 2- Email
+    if (email.includes(&quot;.com&quot;)) {
+        console.log(&quot;✅ Email válido&quot;);
+    } else {
+        console.log(&quot;❌ Email inválido: precisa ter .com&quot;);
+    }
+
+    // 3- Idade
+    if (idade &gt; 0) {
+        console.log(&quot;✅ Idade válida&quot;);
+    } else {
+        console.log(&quot;❌ Idade inválida: precisa ser maior que 0&quot;);
+    }
+
+    console.log(&quot;-----------------------------&quot;);
+}
+
+// Teste com dados corretos
+validar(&quot;Leticia&quot;, &quot;leticia@gmail.com&quot;, 20);
+
+// Teste com dados errados
+validar(&quot;Lu&quot;, &quot;lu@gmail&quot;, 0);
+</pre>
+            </div>
+            <div>
+                <h2>Resultado do console</h2>
+                <div id="console-tela"></div>
+            </div>
+        </div>
+
+        <p class="dica">Para ver no console de verdade: aperte <kbd>F12</kbd> (ou botão direito → Inspecionar) e clique na aba <b>Console</b>.</p>
+    </main>
+
+    <!-- Primeiro o arquivo que mostra o console na tela, depois o script da atividade -->
+    <script src="../console-na-tela.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

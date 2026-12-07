@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desconto - Atividade 4</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <header class="topo">
+        <h1>Desconto</h1>
+        <p>Atividade 4 (Material 3 - 25) · <a href="../index.html">← voltar</a></p>
+    </header>
+
+    <main class="conteudo">
+        <p class="enunciado">Calcular o desconto para compras de R$ 30, R$ 75, R$ 120 e R$ 45 (mesma tabela da Atividade 5).</p>
+
+        <div class="duas-colunas">
+            <div>
+                <h2>Código (script.js)</h2>
+                <pre>// Atividade 4 - Desconto
+// Regra usada (a mesma da Atividade 5):
+//   até R$ 50       → 0%
+//   até R$ 100      → 5%
+//   até R$ 200      → 10%
+//   acima de R$ 200 → 15%
+
+// A função guarda o if/else para não precisar repetir o mesmo código 4 vezes
+function calcularDesconto(valorCompra) {
+    let percentual;
+
+    if (valorCompra &lt;= 50) {
+        percentual = 0;
+    } else if (valorCompra &lt;= 100) {
+        percentual = 5;
+    } else if (valorCompra &lt;= 200) {
+        percentual = 10;
+    } else {
+        percentual = 15;
+    }
+
+    let desconto = valorCompra * percentual / 100;
+    console.log(&quot;Compra de R$&quot;, valorCompra, &quot;→ desconto de&quot;, percentual + &quot;%&quot;, &quot;= R$&quot;, desconto.toFixed(2));
+}
+
+calcularDesconto(30);   // 0%  → R$ 0.00
+calcularDesconto(75);   // 5%  → R$ 3.75
+calcularDesconto(120);  // 10% → R$ 12.00
+calcularDesconto(45);   // 0%  → R$ 0.00
+</pre>
+            </div>
+            <div>
+                <h2>Resultado do console</h2>
+                <div id="console-tela"></div>
+            </div>
+        </div>
+
+        <p class="dica">Para ver no console de verdade: aperte <kbd>F12</kbd> (ou botão direito → Inspecionar) e clique na aba <b>Console</b>.</p>
+    </main>
+
+    <!-- Primeiro o arquivo que mostra o console na tela, depois o script da atividade -->
+    <script src="../console-na-tela.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

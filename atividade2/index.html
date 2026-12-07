@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>if/else - Votar - Atividade 2</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <header class="topo">
+        <h1>if/else - Votar</h1>
+        <p>Atividade 2 (Material 3 - 25) · <a href="../index.html">← voltar</a></p>
+    </header>
+
+    <main class="conteudo">
+        <p class="enunciado">Idade guardada numa variável. SE idade &gt;= 16 → "Pode votar"; SENÃO → "Não pode votar". Cada bloco tem várias linhas.</p>
+
+        <div class="duas-colunas">
+            <div>
+                <h2>Código (script.js)</h2>
+                <pre>// Atividade 2 - if/else com duas opções
+
+// a- &quot;Pergunta&quot; a idade (guardada numa variável)
+let idade = 20;
+
+console.log(&quot;Qual é a sua idade?&quot;, idade);
+
+// b- SE idade &gt;= 16 → &quot;Pode votar&quot;
+if (idade &gt;= 16) {
+    // Cada bloco pode ter várias linhas!
+    console.log(&quot;Pode votar ✅&quot;);
+    console.log(&quot;Não esqueça de levar o título de eleitor.&quot;);
+}
+// c- SENÃO → &quot;Não pode votar&quot;
+else {
+    console.log(&quot;Não pode votar ❌&quot;);
+    console.log(&quot;Faltam&quot;, 16 - idade, &quot;ano(s) para poder votar.&quot;);
+}
+</pre>
+            </div>
+            <div>
+                <h2>Resultado do console</h2>
+                <div id="console-tela"></div>
+            </div>
+        </div>
+
+        <p class="dica">Para ver no console de verdade: aperte <kbd>F12</kbd> (ou botão direito → Inspecionar) e clique na aba <b>Console</b>.</p>
+    </main>
+
+    <!-- Primeiro o arquivo que mostra o console na tela, depois o script da atividade -->
+    <script src="../console-na-tela.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
